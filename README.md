@@ -5,7 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/App-Streamlit-red)
 ![Dataset](https://img.shields.io/badge/Data-UCI%20ML%20Repository-orange)
 
-![App Screenshot](images/app_screenshot.png)
+![App Screenshot](outputs/figures/App.png)
 
 ---
 
